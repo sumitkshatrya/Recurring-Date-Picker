@@ -1,12 +1,41 @@
-# React + Vite
+# Recurring Date Picker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React date recurrence interface with recurrence options, customization controls, date range picker and calendar preview. It uses date-fns and includes a Vitest test script.
 
-Currently, two official plugins are available:
+## Project structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `index.html` — Page entry point
+- `public/` — Static assets
+- `src/` — Application source
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install Node.js and npm. Use the repository's existing lockfiles and configure any required services before starting.
+
+
+```bash
+git clone https://github.com/sumitkshatrya/Recurring-Date-Picker.git
+cd Recurring-Date-Picker
+```
+### Application
+
+
+```bash
+npm install
+npm run dev
+```
+Available checks: `npm run build`, `npm run preview`, `npm run test`.
+
+## Technology
+
+`react` · `vite` · `vitest` · `date-fns`
+
+## Verification
+
+Select a date range and change recurrence options; verify preview behavior across month and year boundaries. Run the available Vitest script.
+
+The commands above are defined by the repository. Build and runtime results should be checked in the target environment before deployment.
+
+## Maintenance
+
+Keep changes focused, document configuration requirements, and follow the [commit and review conventions](https://github.com/sumitkshatrya/sumitkshatrya/blob/main/CONTRIBUTING.md). Report reproducible bugs through the repository's issue tracker without including credentials or personal data.
