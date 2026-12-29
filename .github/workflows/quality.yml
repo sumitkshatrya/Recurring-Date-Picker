@@ -23,6 +23,7 @@ jobs:
           - directory: "."
             commands: |
               npm run build
+              npm test -- --run
     defaults:
       run:
         working-directory: ${{ matrix.directory }}
